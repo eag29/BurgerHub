@@ -1,0 +1,11 @@
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\Eag.BurgerHub.DtoLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\Eag.BurgerHub.DtoLayer.AssemblyInfoInputs.cache
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\Eag.BurgerHub.DtoLayer.AssemblyInfo.cs
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\Eag.BurgerHub.DtoLayer.csproj.CoreCompileInputs.cache
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\bin\Debug\net8.0\Eag.BurgerHub.DtoLayer.deps.json
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\bin\Debug\net8.0\Eag.BurgerHub.DtoLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\bin\Debug\net8.0\Eag.BurgerHub.DtoLayer.pdb
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\Eag.BurgerHub.DtoLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\refint\Eag.BurgerHub.DtoLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\Eag.BurgerHub.DtoLayer.pdb
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DtoLayer\obj\Debug\net8.0\ref\Eag.BurgerHub.DtoLayer.dll

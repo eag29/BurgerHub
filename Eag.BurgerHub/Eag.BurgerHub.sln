@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eag.BurgerHub.EntityLayer", "Eag.BurgerHub.EntityLayer\Eag.BurgerHub.EntityLayer.csproj", "{9B3D3EDA-FEEE-41EA-B892-3C169CBF73C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eag.BurgerHub.DataAccesLayer", "Eag.BurgerHub.DataAccesLayer\Eag.BurgerHub.DataAccesLayer.csproj", "{AD0D50B4-87CE-4D5E-A1D4-1DB835B38546}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eag.BurgerHub.BusinessLayer", "Eag.BurgerHub.BusinessLayer\Eag.BurgerHub.BusinessLayer.csproj", "{1487E615-BDB6-4475-8BEC-5DF24C59BAB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eag.BurgerHub.DtoLayer", "Eag.BurgerHub.DtoLayer\Eag.BurgerHub.DtoLayer.csproj", "{07AB89C1-F292-4473-B8F3-76D3DA2246F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eag.BurgerHub.Api", "Eag.BurgerHub.Api\Eag.BurgerHub.Api.csproj", "{347AFB05-505A-4EB9-A5C8-229FEF069DA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eag.BurgerHub.WebUI", "Eag.BurgerHub.WebUI\Eag.BurgerHub.WebUI.csproj", "{AA05D228-A249-4C48-A2BB-2CD8B8386F9E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B3D3EDA-FEEE-41EA-B892-3C169CBF73C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B3D3EDA-FEEE-41EA-B892-3C169CBF73C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B3D3EDA-FEEE-41EA-B892-3C169CBF73C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B3D3EDA-FEEE-41EA-B892-3C169CBF73C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD0D50B4-87CE-4D5E-A1D4-1DB835B38546}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD0D50B4-87CE-4D5E-A1D4-1DB835B38546}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD0D50B4-87CE-4D5E-A1D4-1DB835B38546}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD0D50B4-87CE-4D5E-A1D4-1DB835B38546}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1487E615-BDB6-4475-8BEC-5DF24C59BAB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1487E615-BDB6-4475-8BEC-5DF24C59BAB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1487E615-BDB6-4475-8BEC-5DF24C59BAB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1487E615-BDB6-4475-8BEC-5DF24C59BAB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07AB89C1-F292-4473-B8F3-76D3DA2246F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07AB89C1-F292-4473-B8F3-76D3DA2246F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07AB89C1-F292-4473-B8F3-76D3DA2246F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07AB89C1-F292-4473-B8F3-76D3DA2246F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{347AFB05-505A-4EB9-A5C8-229FEF069DA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{347AFB05-505A-4EB9-A5C8-229FEF069DA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{347AFB05-505A-4EB9-A5C8-229FEF069DA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{347AFB05-505A-4EB9-A5C8-229FEF069DA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA05D228-A249-4C48-A2BB-2CD8B8386F9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA05D228-A249-4C48-A2BB-2CD8B8386F9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA05D228-A249-4C48-A2BB-2CD8B8386F9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA05D228-A249-4C48-A2BB-2CD8B8386F9E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11A267F8-BF6E-4591-8EEF-D4CF619665A9}
+	EndGlobalSection
+EndGlobal

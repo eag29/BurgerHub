@@ -1,0 +1,17 @@
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\bin\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.deps.json
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\bin\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.runtimeconfig.json
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\bin\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\bin\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.pdb
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\bin\Debug\net8.0\Eag.BurgerHub.EntityLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\bin\Debug\net8.0\Eag.BurgerHub.EntityLayer.pdb
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.csproj.AssemblyReference.cache
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.AssemblyInfoInputs.cache
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.AssemblyInfo.cs
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.csproj.CoreCompileInputs.cache
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.Burg.A346DDB8.Up2Date
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\refint\Eag.BurgerHub.DataAccesLayer.dll
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.pdb
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\Eag.BurgerHub.DataAccesLayer.genruntimeconfig.cache
+C:\Users\emira\OneDrive\Belgeler\Projeler\CoreProjeler\Eag.BurgerHub\Eag.BurgerHub.DataAccesLayer\obj\Debug\net8.0\ref\Eag.BurgerHub.DataAccesLayer.dll

@@ -1,0 +1,90 @@
+﻿@using X.PagedList
+@using X.PagedList.Mvc.Core
+@model IPagedList<ResultMenuTableDto>
+@{
+	ViewData["Title"] = "Index";
+	Layout = "~/Views/AdminLayout/Index.cshtml";
+	int count = (Model.PageNumber - 1) * Model.PageSize;
+}
+
+<div class="content">
+	<div class="container-fluid">
+		<h4 class="page-title">Masa İşlemleri</h4>
+		<div class="row">
+			<div class="col-md-12">
+				<div class="card">
+					<div class="card-header">
+						<div class="card-title">Masa Listesi</div>
+					</div>
+					<div class="card-body">
+
+						<table class="table mt-3">
+							<thead>
+								<tr>
+									<th scope="col">#</th>
+									<th scope="col">Masa</th>
+									<th scope="col">Düzenle</th>
+								</tr>
+							</thead>
+							<tbody>
+								@foreach (var item in Model)
+								{
+									count++;
+									<tr>
+										<th>@count</th>
+										<td>@item.Name</td>
+
+										<td>
+											<a href="/MenuTable/DeleteMenuTable/@item.Id" class="btn btn-danger">Sil</a>
+											<a href="/MenuTable/UpdateMenuTable/@item.Id" class="btn btn-warning">Güncelle</a>
+										</td>
+									</tr>
+								}
+
+							</tbody>
+						</table>
+						<a href="/MenuTable/CreateMenuTable" class="btn btn-primary">Yeni Masa</a>
+					</div>
+					<div class="pagination-wrapper">
+						@Html.PagedListPager(Model, page => Url.Action("Index", new { page }),
+						new PagedListRenderOptions
+						{
+							DisplayLinkToFirstPage = PagedListDisplayMode.Always,
+							DisplayLinkToLastPage = PagedListDisplayMode.Always,
+							DisplayLinkToPreviousPage = PagedListDisplayMode.Always,
+							DisplayLinkToNextPage = PagedListDisplayMode.Always,
+							MaximumPageNumbersToDisplay = 5
+						})
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+<style>
+	.pagination-wrapper ul {
+		display: flex;
+		justify-content: center;
+		list-style: none;
+		padding: 0;
+	}
+
+		.pagination-wrapper ul li {
+			margin: 0 5px;
+		}
+
+			.pagination-wrapper ul li a {
+				padding: 5px 10px;
+				border: 1px solid #ccc;
+				border-radius: 5px;
+				text-decoration: none;
+				color: #333;
+			}
+
+				.pagination-wrapper ul li a:hover {
+					background-color: dodgerblue;
+					color: #fff;
+				}
+</style>

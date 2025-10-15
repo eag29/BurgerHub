@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.WebUI\\Eag.BurgerHub.WebUI.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DataAccesLayer\\Eag.BurgerHub.DataAccesLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DataAccesLayer\\Eag.BurgerHub.DataAccesLayer.csproj",
+        "projectName": "Eag.BurgerHub.DataAccesLayer",
+        "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DataAccesLayer\\Eag.BurgerHub.DataAccesLayer.csproj",
+        "packagesPath": "C:\\Users\\emira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DataAccesLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emira\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.EntityLayer\\Eag.BurgerHub.EntityLayer.csproj": {
+                "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.EntityLayer\\Eag.BurgerHub.EntityLayer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.20, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DtoLayer\\Eag.BurgerHub.DtoLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DtoLayer\\Eag.BurgerHub.DtoLayer.csproj",
+        "projectName": "Eag.BurgerHub.DtoLayer",
+        "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DtoLayer\\Eag.BurgerHub.DtoLayer.csproj",
+        "packagesPath": "C:\\Users\\emira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DtoLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emira\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.EntityLayer\\Eag.BurgerHub.EntityLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.EntityLayer\\Eag.BurgerHub.EntityLayer.csproj",
+        "projectName": "Eag.BurgerHub.EntityLayer",
+        "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.EntityLayer\\Eag.BurgerHub.EntityLayer.csproj",
+        "packagesPath": "C:\\Users\\emira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.EntityLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emira\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.3.1, )"
+            },
+            "Microsoft.Extensions.Identity.Stores": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.WebUI\\Eag.BurgerHub.WebUI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.WebUI\\Eag.BurgerHub.WebUI.csproj",
+        "projectName": "Eag.BurgerHub.WebUI",
+        "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.WebUI\\Eag.BurgerHub.WebUI.csproj",
+        "packagesPath": "C:\\Users\\emira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.WebUI\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\emira\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DataAccesLayer\\Eag.BurgerHub.DataAccesLayer.csproj": {
+                "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DataAccesLayer\\Eag.BurgerHub.DataAccesLayer.csproj"
+              },
+              "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DtoLayer\\Eag.BurgerHub.DtoLayer.csproj": {
+                "projectPath": "C:\\Users\\emira\\OneDrive\\Belgeler\\Projeler\\CoreProjeler\\Eag.BurgerHub\\Eag.BurgerHub.DtoLayer\\Eag.BurgerHub.DtoLayer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MailKit": {
+              "target": "Package",
+              "version": "[4.14.0, )"
+            },
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.3.1, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "MimeKit": {
+              "target": "Package",
+              "version": "[4.14.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "QRCoder": {
+              "target": "Package",
+              "version": "[1.7.0, )"
+            },
+            "X.PagedList.Mvc.Core": {
+              "target": "Package",
+              "version": "[10.5.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
